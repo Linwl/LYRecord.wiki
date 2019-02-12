@@ -1,1 +1,1 @@
-[Installation](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide) - [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet) - [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ) - [API Reference](http://onevcat.github.io/Kingfisher/)
+[首页](https://github.com/Linwl/LYRecord/wiki) - [下一页](https://github.com/Linwl/LYRecord/wiki) - [尾页](https://github.com/Linwl/LYRecord/wiki)
